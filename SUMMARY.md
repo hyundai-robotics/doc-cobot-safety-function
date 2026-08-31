@@ -1,6 +1,6 @@
 ﻿# Table of contents
 
-* [협동로봇 안전 기능 설명서](README.md)
+* [협동로봇 안전 기능 설명서 - YL시리즈(단종)](README.md)
 * [이 설명서에 대하여](about-this-manual/README.md)
   * [저작권](about-this-manual/copyright.md)
   * [표기규약](about-this-manual/notation.md)
